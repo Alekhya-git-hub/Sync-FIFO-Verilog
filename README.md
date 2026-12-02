@@ -8,8 +8,6 @@ It has four flags: full, empty, almost full and almost empty.
 - `design.sv`: the FIFO
 - `testbench.sv`: the testbench
 - `sim_log.txt`: output of the final run
-- `images/`: waveform screenshots
-
 ## How it works
 
 The FIFO keeps a write pointer, a read pointer and a counter of how many entries are stored. The flags come from the counter. If you write while it is full, or read while it is empty, nothing happens. If you read and write in the same cycle, the count stays the same.
