@@ -38,19 +38,19 @@ vvp sim
 
 Whole run: directed tests first, then the random test.
 
-![Full run](images/01_full_regression_overview.png)
+![Full run](full_regression_overview.png)
 
 Filling up. The count reaches 32 and full goes high. Extra writes are ignored.
 
-![Fill to full](images/02_fill_to_full.png)
+![Fill to full](fill_to_full.png)
 
 Emptying. The count goes down to 0 and empty goes high.
 
-![Drain to empty](images/03_drain_to_empty.png)
+![Drain to empty](drain_empty.png)
 
 Reading and writing together. The count stays the same.
 
-![Read and write together](images/04_simultaneous_read_write.png)
+![Read and write together](simultaneous_rd_wr.png)
 
 
 
