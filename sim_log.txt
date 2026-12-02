@@ -1,0 +1,18 @@
+testbench.sv:2: warning: timescale for tb_sync_fifo inherited from another file.
+design.sv:1: ...: The inherited timescale is here.
+VCD info: dumpfile dump.vcd opened for output.
+TEST 1: reset
+TEST 2: fill to full (back-to-back writes)
+TEST 3: overflow attempts
+TEST 4: drain to empty (back-to-back reads)
+TEST 5: underflow attempts
+TEST 6: simultaneous read/write
+TEST 7: simultaneous r/w at full and at empty boundaries
+TEST 8: pointer wrap-around
+TEST 9: random stress
+TEST 10: reset mid-operation
+-----------------------------------------
+Writes accepted: 1747, Reads accepted: 1679
+RESULT: PASS (0 errors)
+-----------------------------------------
+testbench.sv:218: $finish called at 35080000 (1ps)
